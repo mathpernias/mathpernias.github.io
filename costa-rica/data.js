@@ -59,8 +59,8 @@ window.ACTS = [
 ];
 
 window.DAYS = [
-  { j:1, w:"dimanche", s:null, t:"Arrivée à Alajuela", p:["Atterrissage tard le soir : prévoir un taxi ou un Uber.","Nuit près de l'aéroport."] },
-  { j:2, w:"lundi", s:"for", t:"Route vers La Fortuna", go:"Environ 3 h", p:["Départ le matin.","Fin d'après-midi à El Salto."], a:["salto"] },
+  { j:1, w:"dimanche", s:null, t:"Arrivée à Alajuela", p:["Atterrissage un peu avant minuit : la navette de nuit ne roule plus, prévoir un taxi ou un Uber.","Prévenir l'hostel de l'arrivée tardive."] },
+  { j:2, w:"lundi", s:"for", t:"Route vers La Fortuna", go:"Environ 3 h", p:["Nuit courte : grasse matinée, puis départ en fin de matinée.","El Salto en fin d'après-midi si vous êtes en forme."], a:["salto"] },
   { j:3, w:"mardi", s:"for", t:"Volcan et eaux chaudes", p:["Rando à l'Arenal le matin.","El Choyin en fin de journée."], a:["arenal","choyin"] },
   { j:4, w:"mercredi", s:"for", t:"Grosse sortie", p:["Río Celeste à la journée,","ou la cascade et les ponts suspendus."], a:["celeste","cascade","mistico"] },
   { j:5, w:"jeudi", s:"san", t:"Route et ferry vers Santa Teresa", go:"Journée entière", p:["Départ tôt, ferry de Puntarenas à Paquera.","Coucher de soleil si vous arrivez à temps."] },
@@ -72,7 +72,8 @@ window.DAYS = [
   { j:11, w:"mercredi", s:"man", t:"Parc national", p:["Entrée dès l'ouverture.","Playa Biesanz l'après-midi."], a:["parc","biesanz"] },
   { j:12, w:"jeudi", s:"uvi", t:"Route vers Uvita", go:"Environ 1 h 30", p:["Arrêt à Dominical ou à Nauyaca en chemin."], a:["dominical","nauyaca"] },
   { j:13, w:"vendredi", s:"uvi", t:"Baleines", p:["Sortie en bateau le matin.","Queue de baleine à marée basse."], a:["baleines","queue"] },
-  { j:14, w:"samedi", s:"uvi", t:"Retour vers San José", go:"Environ 4 h", p:["Cascade d'Uvita le matin.","Départ en début d'après-midi pour garder de la marge."], a:["catuvita"] }
+  { j:14, w:"samedi", s:"uvi", t:"Dernier jour, puis aéroport", go:"Environ 4 h", p:["Cascade d'Uvita ou plage le matin, puis douche et sacs.","Départ vers 16 h au plus tard, dîner près de l'aéroport.","À l'aéroport vers 23 h : le vol part dans la nuit."], a:["catuvita"] },
+  { j:15, w:"dimanche", s:null, t:"Retour à Montréal", p:["Décollage vers 2 h du matin, escale de presque 4 h à Bogota.","Arrivée à Montréal en milieu d'après-midi."] }
 ];
 
 window.INFO = [
