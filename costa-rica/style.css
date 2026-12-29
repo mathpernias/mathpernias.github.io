@@ -34,7 +34,7 @@ h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.1;margin
 .acts{list-style:none;margin:0;padding:0}
 .acts li{border-top:1px solid var(--line)}
 .row{display:flex;align-items:stretch}
-.row .open{flex:1;min-width:0;display:grid;grid-template-columns:34px 1fr;gap:0 .8rem;text-align:left;background:none;border:0;padding:.85rem 0 .85rem 1rem}
+.row .open{flex:1;min-width:0;display:grid;grid-template-columns:76px 1fr;align-items:center;gap:0 .9rem;text-align:left;background:none;border:0;padding:.85rem 0 .85rem 1rem}
 .num{width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;display:grid;place-items:center}
 .row b{display:block;font-weight:800;line-height:1.3}
 .row small{font-size:.92rem;color:var(--mute)}
@@ -43,7 +43,7 @@ h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.1;margin
 .star svg{width:26px;height:26px;fill:none;stroke:var(--mute);stroke-width:1.8}
 .star[aria-pressed=true] svg{fill:var(--yellow);stroke:#8A6200}
 li.on{background:var(--soft)}
-.more{padding:0 1rem 1.1rem calc(1rem + 34px + .8rem)}
+.more{padding:0 1rem 1.2rem}
 .more p{margin:0 0 .6rem;max-width:60ch}
 .tip{border-left:4px solid var(--yellow);padding-left:.7rem}
 .link{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:.6rem 1rem;min-height:44px}
@@ -88,7 +88,16 @@ li.on{background:var(--soft)}
   #wheel svg{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
 }
 
-.num.dot{width:16px;height:16px;margin:4px 9px}
 .back{font-size:1rem}
 #map .leaflet-tile-pane{filter:saturate(.75) brightness(1.04)}
 @media(max-width:859px){.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:1rem}.filters button{flex:none}}
+.th{position:relative;width:76px;height:76px}
+.th img{display:block;width:76px;height:76px;object-fit:cover;border-radius:8px;background:var(--line)}
+.th .num{position:absolute;left:-6px;top:-6px;width:28px;height:28px;font-size:.9rem;border:2px solid #fff}
+figure{margin:0 0 .8rem}
+figure img{display:block;width:100%;height:auto;border-radius:8px;background:var(--line)}
+figcaption{font-size:.82rem;color:var(--mute);margin-top:.35rem;line-height:1.4}
+figcaption a{color:inherit}
+.hero{margin:0}
+.hero img{border-radius:0}
+.hero figcaption{padding:0 1rem}
