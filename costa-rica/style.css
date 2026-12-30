@@ -158,3 +158,6 @@ figcaption a{color:inherit}
 .num-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:52px;max-width:60ch}
 .num-in input{width:6rem;font:inherit;font-weight:600;text-align:right;padding:.5rem .6rem;border:2px solid var(--mute);border-radius:8px;color:inherit;background:#fff}
 .reset{background:none;border:2px solid var(--ink);border-radius:8px;font-weight:600;padding:.5rem 1rem;min-height:44px;margin:.6rem 0}
+
+.say b{display:block;font-weight:800}
+.say a{color:var(--c);font-weight:600}

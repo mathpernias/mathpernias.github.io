@@ -14,31 +14,39 @@ window.HUB = { name:"Alajuela, première nuit", at:[10.0163,-84.2116] };
 
 window.ACTS = [
   { id:"choyin", s:"for", n:"Sources chaudes d'El Choyin", type:"detente", free:true, price:"Gratuit", time:"2 h", at:[10.4915,-84.7249], q:"El Choyin Hot Springs La Fortuna",
-    d:"Une rivière naturellement chaude en pleine forêt.", tip:"Vas-y tôt et évite le week-end. Ne laisse rien de valeur dans la voiture ou sur la berge." },
+    d:"Une rivière naturellement chaude en pleine forêt.", tip:"Vas-y tôt et évite le week-end. Ne laisse rien de valeur dans la voiture ou sur la berge.",
+    say:"Souvent recommandé. Vas-y de jour : des habitants parlent d'une ambiance bizarre la nuit.", src:"https://www.reddit.com/r/Ticos/comments/1xu1ey3/el_choyin_la_fortuna_de_noche/" },
   { id:"salto", s:"for", n:"El Salto", type:"aventure", free:true, price:"Gratuit", time:"1 à 2 h", at:[10.4580,-84.6429], q:"El Salto La Fortuna",
-    d:"Une corde pour sauter dans la rivière, à 20-25 min à pied du village.", tip:"Regarde les habitués avant de sauter, et n'y va pas après de fortes pluies." },
+    d:"Une corde pour sauter dans la rivière, à 20-25 min à pied du village.", tip:"Regarde les habitués avant de sauter, et n'y va pas après de fortes pluies.",
+    say:"Un bon plan gratuit et détendu, plus animé le week-end.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1ytfhvy/arriving_in_a_few_days_what_are_the_excursions_in/" },
   { id:"arenal", s:"for", n:"Volcan Arenal", type:"nature", price:"Environ 17 $ US", usd:17, time:"Demi-journée", at:[10.4664,-84.7362], q:"Arenal Volcano National Park",
     d:"Rando sur les anciennes coulées de lave, avec vue sur le volcan et le lac.", tip:"Le ciel est souvent plus dégagé le matin." },
   { id:"cascade", s:"for", n:"Cascade de La Fortuna", type:"nature", price:"18 à 20 $ US", usd:20, time:"2 à 3 h", at:[10.4392,-84.6693], q:"La Fortuna Waterfall",
-    d:"Une grande chute d'eau au bout d'un long escalier dans la forêt.", tip:"Garde des forces pour la remontée." },
+    d:"Une grande chute d'eau au bout d'un long escalier dans la forêt.", tip:"Garde des forces pour la remontée.",
+    say:"Belle, on peut s'y baigner, mais jugée chère par certains. Si vous faites Río Celeste, vous pouvez la sauter.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1w3y9ca/is_it_worth_doing_both_rio_celeste_waterfall_hike/" },
   { id:"mistico", s:"for", n:"Ponts suspendus Místico", type:"nature", price:"26 à 32 $ US", usd:30, time:"2 à 3 h", at:[10.4880,-84.7538], q:"Mistico Arenal Hanging Bridges Park",
-    d:"Une boucle facile à hauteur des arbres.", tip:"Avec un guide, on voit bien plus d'animaux." },
+    d:"Une boucle facile à hauteur des arbres.", tip:"Avec un guide, on voit bien plus d'animaux.",
+    say:"Très apprécié, surtout avec un guide. Évite les gros groupes : c'est plus calme en fin d'après-midi.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1iq5k0k/the_good_mid_and_bad_of_la_fortuna_my_take_after/" },
   { id:"celeste", far:true, s:"for", n:"Río Celeste", type:"aventure", price:"Environ 12 $ US l'entrée", usd:12, time:"Journée", at:[10.7036,-84.9908], q:"Rio Celeste Waterfall Tenorio",
-    d:"Une rivière et une cascade bleu turquoise dans le parc du volcan Tenorio.", tip:"Entrée à réserver en ligne auprès du SINAC. Le transport n'est pas compris : c'est à 1 h 30 de route. La couleur est moins vive après la pluie." },
+    d:"Une rivière et une cascade bleu turquoise dans le parc du volcan Tenorio.", tip:"Entrée à réserver en ligne auprès du SINAC. Le transport n'est pas compris : c'est à 1 h 30 de route. La couleur est moins vive après la pluie.",
+    say:"La plupart le préfèrent à la cascade de La Fortuna. Certains l'ont vu bien bleu même après la pluie.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1xpv25v/rio_celeste_keep_or_cancel/" },
 
   { id:"surf", s:"san", n:"Cours de surf", type:"aventure", price:"60 à 120 $ US", usd:80, time:"1 h 30", at:[9.6466,-85.1712], q:"Surf lessons Santa Teresa Costa Rica",
-    d:"Des vagues toute l'année et des écoles partout le long de la plage.", tip:"Compare les écoles : les prix vont du simple au double." },
+    d:"Des vagues toute l'année et des écoles partout le long de la plage.", tip:"Compare les écoles : les prix vont du simple au double.",
+    say:"Les avis sur les moniteurs varient beaucoup. Demande un petit groupe et lis les avis récents de l'école.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1uqdsyz/learning_to_surf_in_santa_teresa/" },
   { id:"hermosa", s:"san", n:"Playa Hermosa", type:"detente", free:true, price:"Gratuit", time:"À volonté", at:[9.6662,-85.1925], q:"Playa Hermosa Santa Teresa Cobano",
     d:"Plus calme que la plage principale, parfaite pour le coucher de soleil.", tip:"Attention aux courants. Garde tes affaires à l'œil." },
   { id:"montezuma", s:"san", n:"Cascades de Montezuma", type:"aventure", free:true, price:"Bus 2,50 $ US l'aller", usd:5, time:"Demi-journée", at:[9.6480,-85.0760], q:"Montezuma Waterfall Costa Rica",
     d:"Trois cascades où se baigner, à 20 min de marche du village.", tip:"Prends des chaussures qui accrochent. Ne saute pas du haut des chutes, il y a eu des accidents graves." },
   { id:"tortuga", far:true, s:"san", n:"Isla Tortuga", type:"detente", price:"107 à 155 $ US", usd:110, time:"Journée", at:[9.7733,-84.8955], q:"Isla Tortuga Costa Rica",
-    d:"Snorkeling, sable clair et eau calme.", tip:"Demande si le masque et le repas sont compris." },
+    d:"Snorkeling, sable clair et eau calme.", tip:"Demande si le masque et le repas sont compris.",
+    say:"Avis partagés : belle plage et bonne ambiance, mais snorkeling moyen. Choisis un petit bateau, pas un party boat.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1r71j9l/isla_tortugaworth_it/" },
   { id:"cabo", s:"san", n:"Réserve Cabo Blanco", type:"nature", price:"12 $ US", usd:12, time:"Demi-journée", at:[9.5800,-85.0940], q:"Reserva Natural Absoluta Cabo Blanco",
     d:"Un sentier en forêt jusqu'à une plage isolée, dans la plus ancienne réserve du pays.", tip:"Fermée le lundi et le mardi, et parfois le mercredi selon les sources. Entre 8 h et 16 h, prends beaucoup d'eau." },
 
   { id:"parc", s:"man", n:"Parc national Manuel Antonio", type:"nature", price:"Environ 18 $ US", usd:18, time:"Demi-journée", at:[9.3880,-84.1420], q:"Manuel Antonio National Park",
-    d:"Singes, paresseux, toucans, puis baignade sur les plages du parc.", tip:"Fermé le mardi. Aucun billet sur place : réserve sur le site du SINAC. La nourriture y est interdite." },
+    d:"Singes, paresseux, toucans, puis baignade sur les plages du parc.", tip:"Fermé le mardi. Aucun billet sur place : réserve sur le site du SINAC. La nourriture y est interdite.",
+    say:"Superbe à l'ouverture, bondé en fin de matinée. Marche au-delà de la première plage. Surveille tes affaires : les singes volent.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1yeu3fz/manuel_antonio_park_worth_it/" },
   { id:"espadilla", s:"man", n:"Playa Espadilla", type:"detente", free:true, price:"Gratuit", time:"À volonté", at:[9.3926,-84.1520], q:"Playa Espadilla Manuel Antonio",
     d:"La grande plage publique, juste à côté du parc.", tip:"Idéale le jour de l'arrivée, quand le parc est fermé." },
   { id:"biesanz", s:"man", n:"Playa Biesanz", type:"detente", free:true, price:"Gratuit", time:"2 à 3 h", at:[9.4009,-84.1684], q:"Playa Biesanz",
@@ -47,11 +55,14 @@ window.ACTS = [
     d:"Une balade dans la mangrove pour voir singes et oiseaux.", tip:"La sortie se fait à marée haute, l'heure change donc chaque jour." },
 
   { id:"queue", s:"uvi", n:"Queue de baleine", type:"nature", price:"6 à 8 $ US", usd:7, time:"2 à 3 h", at:[9.1490,-83.7620], q:"Whale Tail Marino Ballena National Park Uvita",
-    d:"Un banc de sable en forme de queue de baleine, à 30 min de marche de l'entrée.", tip:"Visible seulement à marée basse. Le mieux est d'y aller environ 2 h avant et de revenir avant que la mer remonte. Vérifie l'heure d'ouverture : 7 h ou 8 h selon les sources." },
+    d:"Un banc de sable en forme de queue de baleine, à 30 min de marche de l'entrée.", tip:"Visible seulement à marée basse. Le mieux est d'y aller environ 2 h avant et de revenir avant que la mer remonte. Vérifie l'heure d'ouverture : 7 h ou 8 h selon les sources.",
+    say:"Y aller 1 à 2 h avant la marée basse pour en profiter.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1q6x6ap/looking_for_things_to_do_in_ojochaluvita_area_in/" },
   { id:"baleines", s:"uvi", n:"Baleines à bosse en bateau", type:"aventure", price:"75 à 140 $ US", usd:90, time:"Demi-journée", at:[9.1560,-83.7520], q:"Whale watching Uvita Costa Rica",
-    d:"Janvier et février sont le pic de cette saison.", tip:"Les bateaux partent souvent vers 8 h 30. L'entrée du parc est souvent comprise dans l'excursion." },
+    d:"Janvier et février sont le pic de cette saison.", tip:"Les bateaux partent souvent vers 8 h 30. L'entrée du parc est souvent comprise dans l'excursion.",
+    say:"Plusieurs en ont vu en janvier et février, parfois après une longue attente, mais ce n'est pas garanti. Les compagnies se valent.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1aiffqk/whales_in_uvita/" },
   { id:"nauyaca", s:"uvi", n:"Cascades Nauyaca", type:"aventure", price:"Dès 10 $ US", usd:10, time:"Demi-journée", at:[9.2727,-83.8165], q:"Nauyaca Waterfalls",
-    d:"Deux grandes chutes et un bassin où nager.", tip:"Environ 10 $ US à pied par l'entrée Don Lulo (4 km de marche), 28 à 38 $ US avec transport. Dernières entrées vers 14 h." },
+    d:"Deux grandes chutes et un bassin où nager.", tip:"Environ 10 $ US à pied par l'entrée Don Lulo (4 km de marche), 28 à 38 $ US avec transport. Dernières entrées vers 14 h.",
+    say:"Très recommandé, et la bonne alternative si tu ne veux pas risquer une sortie sans baleine.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1u6kfvx/uvita_to_nauyaca_waterfalls/" },
   { id:"dominical", s:"uvi", n:"Dominical", type:"detente", free:true, price:"Gratuit", time:"Demi-journée", at:[9.2513,-83.8613], q:"Playa Dominical",
     d:"Un village de surfeurs, pour flâner ou regarder les vagues.", tip:"Vagues puissantes : pas l'endroit pour débuter ou nager loin." },
   { id:"catuvita", s:"uvi", n:"Cascade d'Uvita", type:"aventure", price:"Environ 4 $ US", usd:4, time:"2 h", at:[9.1770,-83.7303], q:"Catarata Uvita",
@@ -64,10 +75,10 @@ window.DAYS = [
   { j:3, w:"mardi", s:"for", t:"Volcan et eaux chaudes", p:["Rando à l'Arenal le matin.","El Choyin en fin de journée."], a:["arenal","choyin"] },
   { j:4, w:"mercredi", s:"for", t:"Grosse sortie", p:["Río Celeste à la journée,","ou la cascade et les ponts suspendus."], a:["celeste","cascade","mistico"] },
   { j:5, w:"jeudi", s:"san", t:"Navette et ferry vers Santa Teresa", go:"Environ 8 h", p:["Départ à 5 h 30 pour arriver vers 13 h 30, ou à 9 h pour arriver vers 17 h.","Le ferry va de Puntarenas à Paquera."] },
-  { j:6, w:"vendredi", s:"san", t:"Premier surf", p:["Cours de surf le matin.","Plage et repos."], a:["surf"] },
-  { j:7, w:"samedi", s:"san", t:"Montezuma", p:["Cascades, puis le village."], a:["montezuma"] },
-  { j:8, w:"dimanche", s:"san", t:"Isla Tortuga", p:["Snorkeling et plage en bateau."], a:["tortuga"] },
-  { j:9, w:"lundi", s:"san", t:"Journée libre", p:["Surf, yoga ou rien du tout.","Coucher de soleil à Playa Hermosa."], a:["hermosa"] },
+  { j:6, w:"vendredi", s:"san", t:"Premier surf", p:["Matinée tranquille, surtout si vous êtes sortis la veille.","Cours de surf l'après-midi, puis soirée latino à Tikiliano."], a:["surf"] },
+  { j:7, w:"samedi", s:"san", t:"Montezuma", p:["Cascades, puis le village.","Le soir, grosse soirée à Tikiliano pour ceux qui veulent sortir."], a:["montezuma"] },
+  { j:8, w:"dimanche", s:"san", t:"Journée libre", p:["Récupération après le samedi soir : plage, surf ou yoga.","Coucher de soleil à Playa Hermosa."], a:["hermosa"] },
+  { j:9, w:"lundi", s:"san", t:"Isla Tortuga", p:["Snorkeling et plage en bateau, départ tôt le matin.","Soirée calme : la navette part à 7 h demain."], a:["tortuga"] },
   { j:10, w:"mardi", s:"man", t:"Bateau vers Manuel Antonio", go:"Environ 6 h", p:["Navette à 7 h jusqu'à Montezuma, bateau-taxi, puis route : arrivée vers 13 h.","Le parc est fermé aujourd'hui : après-midi à la plage."], a:["espadilla"] },
   { j:11, w:"mercredi", s:"man", t:"Parc national", p:["Entrée dès l'ouverture.","Playa Biesanz l'après-midi."], a:["parc","biesanz"] },
   { j:12, w:"jeudi", s:"uvi", t:"Navette vers Uvita", go:"Environ 1 h 30", p:["Horaire à demander.","Une fois installés, Dominical ou Nauyaca si le temps le permet."], a:["dominical","nauyaca"] },
@@ -77,11 +88,12 @@ window.DAYS = [
 ];
 
 window.INFO = [
-  { t:"À réserver avant de partir", l:["Billets du parc Manuel Antonio, aucun n'est vendu à l'entrée.","Río Celeste (parc Tenorio), si vous choisissez cette sortie.","Les navettes, dès que les nuits sont confirmées : fin janvier est en haute saison."],
+  { t:"À réserver avant de partir", l:["Billets du parc Manuel Antonio, aucun n'est vendu à l'entrée.","En haute saison, ces billets peuvent partir 1 à 2 semaines avant : à prendre dès que les dates sont confirmées.","Río Celeste (parc Tenorio), si vous choisissez cette sortie.","Les navettes, dès que les nuits sont confirmées : fin janvier est en haute saison."],
     a:["Ouvrir le site du SINAC","https://serviciosenlinea.sinac.go.cr"] },
   { t:"Navettes partagées", l:["Le 25 janvier, aéroport vers La Fortuna : 9 h ou 14 h 30, 44 à 64 $ US.","Le 28 janvier, La Fortuna vers Santa Teresa : 5 h 30 ou 9 h, 55 à 95 $ US.","Le 2 février, Santa Teresa vers Manuel Antonio en bateau : 7 h, 90 à 120 $ US.","Le 4 février, Manuel Antonio vers Uvita : horaire et prix à demander.","Le 6 février, Uvita vers l'aéroport : 15 h 45, 80 à 95 $ US.","Prix par personne relevés fin décembre. Demander si le ferry, le bateau et les taxes sont inclus, et si on vient vous chercher à l'hostel."] },
+  { t:"Pièges à éviter", l:["Santa Teresa : chère, avec des frais parfois ajoutés à la fin. Demander le prix total avant de dire oui.","Manuel Antonio : de faux guides et de faux gardiens abordent les touristes avant l'entrée. N'acheter qu'en ligne.","Manuel Antonio : gourde réutilisable obligatoire, les bouteilles jetables sont refusées.","La Fortuna : éviter les visites en gros groupe."] },
   { t:"Sur place", l:["Ne rien laisser dans une voiture ou seul sur la plage.","En cas de courant, nager parallèlement à la plage.","Numéro d'urgence : 911."] },
-  { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Capotes 😏🍆","Gourde","Carte de la zone téléchargée dans Google Maps"], check:true }
+  { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Capotes 😏🍆","Gourde réutilisable","Carte de la zone téléchargée dans Google Maps"], check:true }
 ];
 
 // Premier jour du voyage (jour 1), sert à calculer toutes les dates
@@ -103,7 +115,7 @@ window.EAT = {
 
 window.RAIN = {
   warn:"S'il pleut fort, évite les baignades en rivière et les cascades : l'eau peut monter très vite, même si la pluie tombe plus haut.",
-  for:[{n:"Atelier chocolat",q:"Rainforest Chocolate Tour La Fortuna",d:"1 h 30, de la fève à la dégustation. 23 à 34 $ US."},{n:"Sources chaudes aménagées",q:"hot springs resort La Fortuna",d:"Les bassins d'un hôtel, encore plus agréables sous la pluie."}],
+  for:[{n:"Atelier chocolat",q:"Rainforest Chocolate Tour La Fortuna",d:"1 h 30, de la fève à la dégustation. 23 à 34 $ US."},{n:"Las Termalitas",q:"Termalitas del Arenal La Fortuna",d:"Bains chauds à petit prix, 11 $ US selon un avis récent. Pratique aussi si El Choyin est bondé."},{n:"Sources chaudes aménagées",q:"hot springs resort La Fortuna",d:"Les bassins d'un hôtel, encore plus agréables sous la pluie."}],
   san:[{n:"Cours de yoga",q:"yoga Santa Teresa Costa Rica",d:"Beaucoup de studios couverts, à la séance."},{n:"Surf quand même",q:"Surf lessons Santa Teresa Costa Rica",d:"La pluie ne gêne pas, l'orage oui : demande à l'école."}],
   man:[{n:"Plantation d'épices Villa Vanilla",q:"Villa Vanilla Rainforest Spices Quepos",d:"Vanille, cannelle et dégustation. Environ 65 $ US avec transport."},{n:"Marché de Quepos",q:"Mercado Municipal Quepos",d:"Pour manger local au sec, dans les petites sodas."}],
   uvi:[{n:"Parque Reptilandia",q:"Parque Reptilandia Dominical",d:"Serpents, crocodiles et dragons de Komodo, de 9 h à 16 h 30. À 20 min d'Uvita, repas des animaux le vendredi."},{n:"Un café à Dominical",q:"café Dominical Costa Rica",d:"Pour regarder les vagues à l'abri."}]
@@ -118,8 +130,8 @@ window.BUDGET = {
 
 window.PARTY = {
   warn:"Les soirées changent souvent : vérifie l'Instagram du lieu le jour même. Prévois le retour en taxi, garde ton verre à l'œil et ne te baigne pas la nuit.",
-  for:[{n:"La Fortuna Pub",d:"Bières et concerts, ambiance détendue."},{n:"Lava Lounge",q:"Lava Lounge La Fortuna Costa Rica",d:"Cocktails et musique live au centre du village."}],
-  san:[{n:"Somos, jeudi 28 janvier",q:"Somos Santa Teresa Costa Rica",d:"Annoncée comme la plus grosse soirée de la semaine, le soir de votre arrivée."},{n:"Tikiliano, vendredi 29 et samedi 30 janvier",q:"Tikiliano Santa Teresa Costa Rica",d:"Latino et reggaeton le vendredi, grosse soirée le samedi."},{n:"Banana Beach",q:"Banana Beach Santa Teresa Costa Rica",d:"Musique live et feu de camp sur la plage, presque tous les soirs."}],
+  for:[{n:"La Fortuna Pub",d:"Bières et concerts, ambiance détendue."},{n:"Lava Lounge",q:"Lava Lounge La Fortuna Costa Rica",d:"Bar-restaurant au centre du village, recommandé par un youtubeur."}],
+  san:[{n:"Somos, jeudi 28 janvier",q:"Somos Santa Teresa Costa Rica",d:"Annoncée comme la plus grosse soirée de la semaine. Fermerait vers 23 h : commencez ici, puis Tikiliano."},{n:"Tikiliano, vendredi 29 et samedi 30 janvier",q:"Tikiliano Santa Teresa Costa Rica",d:"Latino et reggaeton le vendredi, grosse soirée le samedi."},{n:"Banana Beach",q:"Banana Beach Santa Teresa Costa Rica",d:"Musique live et feu de camp sur la plage. Ferme tôt, et sa grosse soirée est le mercredi."}],
   man:[{n:"Cuban Republik, Quepos",q:"Cuban Republik Disco Lounge Quepos",d:"La boîte du coin : salsa, reggaeton et bachata. Plus calme en semaine."},{n:"El Patio de Café Milagro",q:"Cafe Milagro Manuel Antonio",d:"Cocktails et musique live, plus tranquille."}],
   uvi:[{n:"Fuego Brew Co., vendredi 5 février",q:"Fuego Brew Co Dominical",d:"Bières artisanales à Dominical, concert la plupart des vendredis, jusqu'à minuit."}]
 };
