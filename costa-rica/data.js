@@ -81,7 +81,7 @@ window.INFO = [
     a:["Ouvrir le site du SINAC","https://serviciosenlinea.sinac.go.cr"] },
   { t:"Navettes partagées", l:["Le 25 janvier, aéroport vers La Fortuna : 9 h ou 14 h 30, 44 à 64 $ US.","Le 28 janvier, La Fortuna vers Santa Teresa : 5 h 30 ou 9 h, 55 à 95 $ US.","Le 2 février, Santa Teresa vers Manuel Antonio en bateau : 7 h, 90 à 120 $ US.","Le 4 février, Manuel Antonio vers Uvita : horaire et prix à demander.","Le 6 février, Uvita vers l'aéroport : 15 h 45, 80 à 95 $ US.","Prix par personne relevés fin décembre. Demander si le ferry, le bateau et les taxes sont inclus, et si on vient vous chercher à l'hostel."] },
   { t:"Sur place", l:["Ne rien laisser dans une voiture ou seul sur la plage.","En cas de courant, nager parallèlement à la plage.","Numéro d'urgence : 911."] },
-  { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Gourde","Carte de la zone téléchargée dans Google Maps"], check:true }
+  { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Capotes 😏🍆","Gourde","Carte de la zone téléchargée dans Google Maps"], check:true }
 ];
 
 // Premier jour du voyage (jour 1), sert à calculer toutes les dates
