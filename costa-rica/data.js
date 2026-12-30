@@ -95,9 +95,9 @@ window.TIDES = [
 ];
 
 window.EAT = {
-  for:[{n:"Soda La Hormiga",d:"La soda la plus recommandée du village, casado autour de 6 $ US."},{n:"Soda Víquez",d:"Près du parc central, portions généreuses et petit budget."},{n:"La Fortuna Pub",d:"Pour boire un verre, souvent avec un concert."}],
-  san:[{n:"Soda Tiquicia",d:"Casado de poisson ou de poulet, 8 à 11 $ US, énormes portions."},{n:"Eat Street",d:"Plusieurs cuisines au même endroit, décontracté et pas cher."},{n:"La Lora Amarilla",d:"Le bar pour danser et écouter de la musique live."}],
-  man:[{n:"Soda Sánchez, Quepos",d:"Cuisine locale à petit prix, dès le petit-déjeuner."},{n:"Falafel Bar, Manuel Antonio",d:"Bon choix végétarien et bon marché."},{n:"Yolo Sports Bar, Manuel Antonio",d:"Pour sortir le soir, avec musique live."}],
+  for:[{n:"Soda La Hormiga",d:"La soda la plus recommandée du village, casado autour de 6 $ US."},{n:"Soda Víquez",d:"Près du parc central, portions généreuses et petit budget."}],
+  san:[{n:"Soda Tiquicia",d:"Casado de poisson ou de poulet, 8 à 11 $ US, énormes portions."},{n:"Eat Street",d:"Plusieurs cuisines au même endroit, décontracté et pas cher."}],
+  man:[{n:"Soda Sánchez, Quepos",d:"Cuisine locale à petit prix, dès le petit-déjeuner."},{n:"Falafel Bar, Manuel Antonio",d:"Bon choix végétarien et bon marché."}],
   uvi:[{n:"Soda Ranchito Doña María",d:"Casados maison dans la verdure. Plutôt le midi, ferme vers 16 h."},{n:"Los Laureles",d:"Soda et bar familial, connu pour son chifrijo."},{n:"Los Almendros, Uvita",d:"Grandes portions à l'entrée du parc Marino Ballena."}]
 };
 
@@ -114,4 +114,12 @@ window.BUDGET = {
   rate:1.44, nights:13, night:21, days:13, food:25,
   rides:[["r2","Aéroport vers La Fortuna",54],["r5","La Fortuna vers Santa Teresa",75],["r10","Santa Teresa vers Manuel Antonio, bateau",100],["r12","Manuel Antonio vers Uvita, à confirmer",40],["r14","Uvita vers l'aéroport",90]],
   on:["r2","r5","r10","r12","r14","arenal","celeste","surf","montezuma","tortuga","parc","baleines","catuvita","queue"]
+};
+
+window.PARTY = {
+  warn:"Les soirées changent souvent : vérifie l'Instagram du lieu le jour même. Prévois le retour en taxi, garde ton verre à l'œil et ne te baigne pas la nuit.",
+  for:[{n:"La Fortuna Pub",d:"Bières et concerts, ambiance détendue."},{n:"Lava Lounge",q:"Lava Lounge La Fortuna Costa Rica",d:"Cocktails et musique live au centre du village."}],
+  san:[{n:"Somos, jeudi 28 janvier",q:"Somos Santa Teresa Costa Rica",d:"Annoncée comme la plus grosse soirée de la semaine, le soir de votre arrivée."},{n:"Tikiliano, vendredi 29 et samedi 30 janvier",q:"Tikiliano Santa Teresa Costa Rica",d:"Latino et reggaeton le vendredi, grosse soirée le samedi."},{n:"Banana Beach",q:"Banana Beach Santa Teresa Costa Rica",d:"Musique live et feu de camp sur la plage, presque tous les soirs."}],
+  man:[{n:"Cuban Republik, Quepos",q:"Cuban Republik Disco Lounge Quepos",d:"La boîte du coin : salsa, reggaeton et bachata. Plus calme en semaine."},{n:"El Patio de Café Milagro",q:"Cafe Milagro Manuel Antonio",d:"Cocktails et musique live, plus tranquille."}],
+  uvi:[{n:"Fuego Brew Co., vendredi 5 février",q:"Fuego Brew Co Dominical",d:"Bières artisanales à Dominical, concert la plupart des vendredis, jusqu'à minuit."}]
 };

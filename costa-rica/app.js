@@ -74,7 +74,7 @@ function credit(k){const p=PHOTOS[k];return `Photo : <a href="${esc(p.page)}" ta
 function photo(k,n){const p=PHOTOS[k];return `<figure><img src="photos/${k}.webp" alt="${esc(p.cap||n)}" width="880" height="560"><figcaption>${p.cap?esc(p.cap)+'. ':''}${credit(k)}</figcaption></figure>`}
 const gm=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const places=l=>`<ul class="places">${l.map(x=>`<li><a href="${gm(x.q||x.n+' Costa Rica')}" target="_blank" rel="noopener">${esc(x.n)}</a><span>${esc(x.d)}</span></li>`).join('')}</ul>`;
-const extras=s=>`<section class="extra" style="--c:${stopOf(s).color}"><h3>Où manger et sortir</h3>${places(EAT[s])}<h3>S'il pleut</h3>${places(RAIN[s])}<p class="tip">${esc(RAIN.warn)}</p></section>`;
+const extras=s=>`<section class="extra" style="--c:${stopOf(s).color}"><h3>Où manger</h3>${places(EAT[s])}<h3>Faire la fête</h3>${places(PARTY[s])}<p class="tip">${esc(PARTY.warn)}</p><h3>S'il pleut</h3>${places(RAIN[s])}<p class="tip">${esc(RAIN.warn)}</p></section>`;
 const tide=t=>`<div class="tide${t.best?' best':''}"><b>${t.d}</b><p>Marée basse à <strong>${t.low[0]}</strong> et ${t.low[1]}, haute à ${t.high}. ${esc(t.note)}</p></div>`;
 function drawAct(){
   const s=stop&&stopOf(stop), list=shown();
@@ -88,7 +88,7 @@ function drawToday(){
   if(today<1){const n=1-today;return `<p class="count">${n===1?'Départ demain':`Départ dans ${n} jours`}</p>`}
   if(!during) return '';
   const d=DAYS[today-1],n=DAYS[today],t=TIDES.find(x=>x.j===today),c=d.s?stopOf(d.s).color:'#17233F';
-  return `<section class="today" style="--c:${c}"><p class="when">Aujourd'hui, ${d.w} ${dateOf(d.j)}</p><h2>${esc(d.t)}</h2>${d.go?`<p>Trajet : ${d.go.toLowerCase()}</p>`:''}<ul>${d.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${chips(d)}${t?tide(t):''}${d.s?`<details><summary>Où manger et sortir</summary>${places(EAT[d.s])}</details><details><summary>S'il pleut</summary>${places(RAIN[d.s])}<p class="tip">${esc(RAIN.warn)}</p></details>`:''}${n?`<p class="next">Demain : ${esc(n.t)}</p>`:''}</section>`;
+  return `<section class="today" style="--c:${c}"><p class="when">Aujourd'hui, ${d.w} ${dateOf(d.j)}</p><h2>${esc(d.t)}</h2>${d.go?`<p>Trajet : ${d.go.toLowerCase()}</p>`:''}<ul>${d.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${chips(d)}${t?tide(t):''}${d.s?`<details><summary>Où manger</summary>${places(EAT[d.s])}</details><details><summary>Faire la fête</summary>${places(PARTY[d.s])}<p class="tip">${esc(PARTY.warn)}</p></details><details><summary>S'il pleut</summary>${places(RAIN[d.s])}<p class="tip">${esc(RAIN.warn)}</p></details>`:''}${n?`<p class="next">Demain : ${esc(n.t)}</p>`:''}</section>`;
 }
 function drawDays(){return `${drawToday()}<div class="head"><h2>Programme</h2><p>Du 24 janvier au 7 février. Les nuits par étape restent à confirmer.</p></div><ol class="days">${DAYS.map(d=>{const s=d.s&&stopOf(d.s);return `<li class="${d.j===today?'now':''}" style="--c:${s?s.color:'#17233F'}"><span class="dnum" aria-hidden="true">${d.j}</span><div><h3>${esc(d.t)}</h3><span class="w">${d.w[0].toUpperCase()+d.w.slice(1)} ${dateOf(d.j)}${d.go?'. Trajet : '+d.go.toLowerCase():''}</span><p>${d.p.map(esc).join(' ')}</p>${chips(d)}</div></li>`}).join('')}</ol>`}
 const usd=n=>Math.round(n).toLocaleString('fr-CA')+'\u00a0$\u00a0US', cad=n=>Math.round(n*bud.rate).toLocaleString('fr-CA')+'\u00a0$\u00a0CA';
