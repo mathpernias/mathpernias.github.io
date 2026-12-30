@@ -1,0 +1,4 @@
+Hanken Grotesk et Shrikhand sont distribuées sous SIL Open Font License 1.1.
+Hanken Grotesk : https://github.com/marcologous/hanken-grotesk
+Shrikhand : https://github.com/jonpinhorn/shrikhand
+Licence : https://openfontlicense.org

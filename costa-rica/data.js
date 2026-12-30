@@ -1,13 +1,13 @@
 // Tout le contenu du site est ici : modifie ce fichier pour changer les étapes, activités ou jours.
 // type : "aventure" | "nature" | "detente"   free : true si gratuit   q : recherche Google Maps
 window.STOPS = [
-  { id:"for", name:"La Fortuna", color:"#0B7A4B", at:[10.4709,-84.6453], zoom:12, days:"Jours 2 à 5",
+  { id:"for", name:"La Fortuna", color:"#0B7A4B", at:[10.4709,-84.6453], zoom:12, days:"Du 25 au 28 janvier",
     intro:"Un volcan, des rivières chaudes et la jungle. L'étape la plus active du voyage." },
-  { id:"san", name:"Santa Teresa", color:"#12479B", at:[9.6466,-85.1690], zoom:11, days:"Jours 5 à 10",
+  { id:"san", name:"Santa Teresa", color:"#12479B", at:[9.6466,-85.1690], zoom:11, days:"Du 28 janvier au 2 février",
     intro:"Surf le matin, hamac l'après-midi, coucher de soleil sur la plage le soir." },
-  { id:"man", name:"Manuel Antonio", color:"#A3195B", at:[9.4020,-84.1560], zoom:12, days:"Jours 10 à 12",
+  { id:"man", name:"Manuel Antonio", color:"#A3195B", at:[9.4020,-84.1560], zoom:12, days:"Du 2 au 4 février",
     intro:"Des singes et des paresseux à deux pas de plages superbes." },
-  { id:"uvi", name:"Uvita", color:"#6A3FA0", at:[9.1650,-83.7400], zoom:11, days:"Jours 12 à 14",
+  { id:"uvi", name:"Uvita", color:"#6A3FA0", at:[9.1650,-83.7400], zoom:11, days:"Du 4 au 6 février",
     intro:"La côte sauvage du sud : baleines, cascades et longues plages vides." }
 ];
 window.HUB = { name:"Alajuela, première nuit", at:[10.0163,-84.2116] };
@@ -17,45 +17,45 @@ window.ACTS = [
     d:"Une rivière naturellement chaude en pleine forêt.", tip:"Vas-y tôt et évite le week-end. Ne laisse rien de valeur dans la voiture ou sur la berge." },
   { id:"salto", s:"for", n:"El Salto", type:"aventure", free:true, price:"Gratuit", time:"1 à 2 h", at:[10.4580,-84.6429], q:"El Salto La Fortuna",
     d:"Une corde pour sauter dans la rivière, à 20-25 min à pied du village.", tip:"Regarde les habitués avant de sauter, et n'y va pas après de fortes pluies." },
-  { id:"arenal", s:"for", n:"Volcan Arenal", type:"nature", price:"Environ 17 $ US", time:"Demi-journée", at:[10.4664,-84.7362], q:"Arenal Volcano National Park",
+  { id:"arenal", s:"for", n:"Volcan Arenal", type:"nature", price:"Environ 17 $ US", usd:17, time:"Demi-journée", at:[10.4664,-84.7362], q:"Arenal Volcano National Park",
     d:"Rando sur les anciennes coulées de lave, avec vue sur le volcan et le lac.", tip:"Le ciel est souvent plus dégagé le matin." },
-  { id:"cascade", s:"for", n:"Cascade de La Fortuna", type:"nature", price:"Payant", time:"2 à 3 h", at:[10.4392,-84.6693], q:"La Fortuna Waterfall",
+  { id:"cascade", s:"for", n:"Cascade de La Fortuna", type:"nature", price:"18 à 20 $ US", usd:20, time:"2 à 3 h", at:[10.4392,-84.6693], q:"La Fortuna Waterfall",
     d:"Une grande chute d'eau au bout d'un long escalier dans la forêt.", tip:"Garde des forces pour la remontée." },
-  { id:"mistico", s:"for", n:"Ponts suspendus Místico", type:"nature", price:"Payant", time:"2 à 3 h", at:[10.4880,-84.7538], q:"Mistico Arenal Hanging Bridges Park",
+  { id:"mistico", s:"for", n:"Ponts suspendus Místico", type:"nature", price:"26 à 32 $ US", usd:30, time:"2 à 3 h", at:[10.4880,-84.7538], q:"Mistico Arenal Hanging Bridges Park",
     d:"Une boucle facile à hauteur des arbres.", tip:"Avec un guide, on voit bien plus d'animaux." },
-  { id:"celeste", far:true, s:"for", n:"Río Celeste", type:"aventure", price:"Payant", time:"Journée", at:[10.7036,-84.9908], q:"Rio Celeste Waterfall Tenorio",
-    d:"Une rivière et une cascade bleu turquoise dans le parc du volcan Tenorio.", tip:"Entrée à réserver en ligne auprès du SINAC. La couleur est moins vive après la pluie." },
+  { id:"celeste", far:true, s:"for", n:"Río Celeste", type:"aventure", price:"Environ 12 $ US l'entrée", usd:12, time:"Journée", at:[10.7036,-84.9908], q:"Rio Celeste Waterfall Tenorio",
+    d:"Une rivière et une cascade bleu turquoise dans le parc du volcan Tenorio.", tip:"Entrée à réserver en ligne auprès du SINAC. Le transport n'est pas compris : c'est à 1 h 30 de route. La couleur est moins vive après la pluie." },
 
-  { id:"surf", s:"san", n:"Cours de surf", type:"aventure", price:"60 à 120 $ US", time:"1 h 30", at:[9.6466,-85.1712], q:"Surf lessons Santa Teresa Costa Rica",
+  { id:"surf", s:"san", n:"Cours de surf", type:"aventure", price:"60 à 120 $ US", usd:80, time:"1 h 30", at:[9.6466,-85.1712], q:"Surf lessons Santa Teresa Costa Rica",
     d:"Des vagues toute l'année et des écoles partout le long de la plage.", tip:"Compare les écoles : les prix vont du simple au double." },
   { id:"hermosa", s:"san", n:"Playa Hermosa", type:"detente", free:true, price:"Gratuit", time:"À volonté", at:[9.6662,-85.1925], q:"Playa Hermosa Santa Teresa Cobano",
     d:"Plus calme que la plage principale, parfaite pour le coucher de soleil.", tip:"Attention aux courants. Garde tes affaires à l'œil." },
-  { id:"montezuma", s:"san", n:"Cascades de Montezuma", type:"aventure", free:true, price:"Bus 2,50 $ US l'aller", time:"Demi-journée", at:[9.6480,-85.0760], q:"Montezuma Waterfall Costa Rica",
+  { id:"montezuma", s:"san", n:"Cascades de Montezuma", type:"aventure", free:true, price:"Bus 2,50 $ US l'aller", usd:5, time:"Demi-journée", at:[9.6480,-85.0760], q:"Montezuma Waterfall Costa Rica",
     d:"Trois cascades où se baigner, à 20 min de marche du village.", tip:"Prends des chaussures qui accrochent. Ne saute pas du haut des chutes, il y a eu des accidents graves." },
-  { id:"tortuga", far:true, s:"san", n:"Isla Tortuga", type:"detente", price:"Excursion en bateau", time:"Journée", at:[9.7733,-84.8955], q:"Isla Tortuga Costa Rica",
+  { id:"tortuga", far:true, s:"san", n:"Isla Tortuga", type:"detente", price:"107 à 155 $ US", usd:110, time:"Journée", at:[9.7733,-84.8955], q:"Isla Tortuga Costa Rica",
     d:"Snorkeling, sable clair et eau calme.", tip:"Demande si le masque et le repas sont compris." },
-  { id:"cabo", s:"san", n:"Réserve Cabo Blanco", type:"nature", price:"Payant", time:"Demi-journée", at:[9.5800,-85.0940], q:"Reserva Natural Absoluta Cabo Blanco",
-    d:"Un sentier en forêt jusqu'à une plage isolée, dans la plus ancienne réserve du pays.", tip:"Vérifie les jours d'ouverture avant de partir et prends beaucoup d'eau." },
+  { id:"cabo", s:"san", n:"Réserve Cabo Blanco", type:"nature", price:"12 $ US", usd:12, time:"Demi-journée", at:[9.5800,-85.0940], q:"Reserva Natural Absoluta Cabo Blanco",
+    d:"Un sentier en forêt jusqu'à une plage isolée, dans la plus ancienne réserve du pays.", tip:"Fermée le lundi et le mardi, et parfois le mercredi selon les sources. Entre 8 h et 16 h, prends beaucoup d'eau." },
 
-  { id:"parc", s:"man", n:"Parc national Manuel Antonio", type:"nature", price:"Billet en ligne", time:"Demi-journée", at:[9.3880,-84.1420], q:"Manuel Antonio National Park",
+  { id:"parc", s:"man", n:"Parc national Manuel Antonio", type:"nature", price:"Environ 18 $ US", usd:18, time:"Demi-journée", at:[9.3880,-84.1420], q:"Manuel Antonio National Park",
     d:"Singes, paresseux, toucans, puis baignade sur les plages du parc.", tip:"Fermé le mardi. Aucun billet sur place : réserve sur le site du SINAC. La nourriture y est interdite." },
   { id:"espadilla", s:"man", n:"Playa Espadilla", type:"detente", free:true, price:"Gratuit", time:"À volonté", at:[9.3926,-84.1520], q:"Playa Espadilla Manuel Antonio",
     d:"La grande plage publique, juste à côté du parc.", tip:"Idéale le jour de l'arrivée, quand le parc est fermé." },
   { id:"biesanz", s:"man", n:"Playa Biesanz", type:"detente", free:true, price:"Gratuit", time:"2 à 3 h", at:[9.4009,-84.1684], q:"Playa Biesanz",
     d:"Une petite crique abritée, bonne pour le snorkeling.", tip:"Accès par un court sentier. Arrive tôt." },
-  { id:"damas", s:"man", n:"Kayak à Isla Damas", type:"aventure", price:"Excursion", time:"3 h", at:[9.4508,-84.1937], q:"Isla Damas mangrove kayak Quepos",
-    d:"Une balade dans la mangrove pour voir singes et oiseaux.", tip:"L'horaire dépend de la marée." },
+  { id:"damas", s:"man", n:"Kayak à Isla Damas", type:"aventure", price:"Dès 50 $ US", usd:50, time:"3 h", at:[9.4508,-84.1937], q:"Isla Damas mangrove kayak Quepos",
+    d:"Une balade dans la mangrove pour voir singes et oiseaux.", tip:"La sortie se fait à marée haute, l'heure change donc chaque jour." },
 
-  { id:"queue", s:"uvi", n:"Queue de baleine", type:"nature", price:"Environ 7 $ US", time:"2 à 3 h", at:[9.1490,-83.7620], q:"Whale Tail Marino Ballena National Park Uvita",
-    d:"Un banc de sable en forme de queue de baleine, à 30 min de marche de l'entrée.", tip:"Visible seulement à marée basse. Pars quand la mer descend, pas quand elle remonte." },
-  { id:"baleines", s:"uvi", n:"Baleines à bosse en bateau", type:"aventure", price:"Excursion", time:"Demi-journée", at:[9.1560,-83.7520], q:"Whale watching Uvita Costa Rica",
-    d:"Janvier et février sont le pic de cette saison.", tip:"L'entrée du parc est souvent comprise dans l'excursion." },
-  { id:"nauyaca", s:"uvi", n:"Cascades Nauyaca", type:"aventure", price:"Payant", time:"Demi-journée", at:[9.2727,-83.8165], q:"Nauyaca Waterfalls",
-    d:"Deux grandes chutes et un bassin où nager.", tip:"L'accès à pied est long : renseigne-toi sur le transport en 4x4." },
+  { id:"queue", s:"uvi", n:"Queue de baleine", type:"nature", price:"6 à 8 $ US", usd:7, time:"2 à 3 h", at:[9.1490,-83.7620], q:"Whale Tail Marino Ballena National Park Uvita",
+    d:"Un banc de sable en forme de queue de baleine, à 30 min de marche de l'entrée.", tip:"Visible seulement à marée basse. Le mieux est d'y aller environ 2 h avant et de revenir avant que la mer remonte. Vérifie l'heure d'ouverture : 7 h ou 8 h selon les sources." },
+  { id:"baleines", s:"uvi", n:"Baleines à bosse en bateau", type:"aventure", price:"75 à 140 $ US", usd:90, time:"Demi-journée", at:[9.1560,-83.7520], q:"Whale watching Uvita Costa Rica",
+    d:"Janvier et février sont le pic de cette saison.", tip:"Les bateaux partent souvent vers 8 h 30. L'entrée du parc est souvent comprise dans l'excursion." },
+  { id:"nauyaca", s:"uvi", n:"Cascades Nauyaca", type:"aventure", price:"Dès 10 $ US", usd:10, time:"Demi-journée", at:[9.2727,-83.8165], q:"Nauyaca Waterfalls",
+    d:"Deux grandes chutes et un bassin où nager.", tip:"Environ 10 $ US à pied par l'entrée Don Lulo (4 km de marche), 28 à 38 $ US avec transport. Dernières entrées vers 14 h." },
   { id:"dominical", s:"uvi", n:"Dominical", type:"detente", free:true, price:"Gratuit", time:"Demi-journée", at:[9.2513,-83.8613], q:"Playa Dominical",
     d:"Un village de surfeurs, pour flâner ou regarder les vagues.", tip:"Vagues puissantes : pas l'endroit pour débuter ou nager loin." },
-  { id:"catuvita", s:"uvi", n:"Cascade d'Uvita", type:"aventure", price:"Petite entrée", time:"2 h", at:[9.1770,-83.7303], q:"Catarata Uvita",
-    d:"Un bassin frais tout près du village.", tip:"Prévois du liquide pour l'entrée." }
+  { id:"catuvita", s:"uvi", n:"Cascade d'Uvita", type:"aventure", price:"Environ 4 $ US", usd:4, time:"2 h", at:[9.1770,-83.7303], q:"Catarata Uvita",
+    d:"Un bassin frais tout près du village.", tip:"Prévois 2 000 à 3 000 colones en liquide." }
 ];
 
 window.DAYS = [
@@ -71,15 +71,47 @@ window.DAYS = [
   { j:10, w:"mardi", s:"man", t:"Bateau vers Manuel Antonio", go:"Environ 6 h", p:["Navette à 7 h jusqu'à Montezuma, bateau-taxi, puis route : arrivée vers 13 h.","Le parc est fermé aujourd'hui : après-midi à la plage."], a:["espadilla"] },
   { j:11, w:"mercredi", s:"man", t:"Parc national", p:["Entrée dès l'ouverture.","Playa Biesanz l'après-midi."], a:["parc","biesanz"] },
   { j:12, w:"jeudi", s:"uvi", t:"Navette vers Uvita", go:"Environ 1 h 30", p:["Horaire à demander.","Une fois installés, Dominical ou Nauyaca si le temps le permet."], a:["dominical","nauyaca"] },
-  { j:13, w:"vendredi", s:"uvi", t:"Baleines", p:["Sortie en bateau le matin.","Queue de baleine à marée basse."], a:["baleines","queue"] },
-  { j:14, w:"samedi", s:"uvi", t:"Dernier jour, puis aéroport", go:"4 à 5 h", p:["Cascade d'Uvita ou plage le matin, puis douche et sacs.","Navette à 15 h 45, arrivée à l'aéroport vers 20 h ou 21 h.","Dîner sur place : le vol part dans la nuit."], a:["catuvita"] },
+  { j:13, w:"vendredi", s:"uvi", t:"Baleines", p:["Sortie en bateau le matin, souvent vers 8 h 30.","Cascade d'Uvita l'après-midi."], a:["baleines","catuvita"] },
+  { j:14, w:"samedi", s:"uvi", t:"Queue de baleine, puis aéroport", go:"4 à 5 h", p:["Marée basse à 8 h 37 : partir à la Queue de baleine dès l'ouverture du parc.","Douche et sacs, puis navette à 15 h 45. Arrivée à l'aéroport vers 20 h ou 21 h.","Dîner sur place : le vol part dans la nuit."], a:["queue"] },
   { j:15, w:"dimanche", s:null, t:"Retour à Montréal", p:["Décollage vers 2 h du matin, escale de presque 4 h à Bogota.","Arrivée à Montréal en milieu d'après-midi."] }
 ];
 
 window.INFO = [
   { t:"À réserver avant de partir", l:["Billets du parc Manuel Antonio, aucun n'est vendu à l'entrée.","Río Celeste (parc Tenorio), si vous choisissez cette sortie.","Les navettes, dès que les nuits sont confirmées : fin janvier est en haute saison."],
     a:["Ouvrir le site du SINAC","https://serviciosenlinea.sinac.go.cr"] },
-  { t:"Navettes partagées", l:["Jour 2, aéroport vers La Fortuna : 9 h ou 14 h 30, 44 à 64 $ US.","Jour 5, La Fortuna vers Santa Teresa : 5 h 30 ou 9 h, 55 à 95 $ US.","Jour 10, Santa Teresa vers Manuel Antonio en bateau : 7 h, 90 à 120 $ US.","Jour 12, Manuel Antonio vers Uvita : horaire et prix à demander.","Jour 14, Uvita vers l'aéroport : 15 h 45, 80 à 95 $ US.","Prix par personne relevés fin décembre. Demander si le ferry, le bateau et les taxes sont inclus, et si on vient vous chercher à l'hostel."] },
-  { t:"Sur place", l:["Vérifier les marées à Uvita la veille.","Ne rien laisser dans une voiture ou seul sur la plage.","En cas de courant, nager parallèlement à la plage.","Numéro d'urgence : 911."] },
-  { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Gourde"], check:true }
+  { t:"Navettes partagées", l:["Le 25 janvier, aéroport vers La Fortuna : 9 h ou 14 h 30, 44 à 64 $ US.","Le 28 janvier, La Fortuna vers Santa Teresa : 5 h 30 ou 9 h, 55 à 95 $ US.","Le 2 février, Santa Teresa vers Manuel Antonio en bateau : 7 h, 90 à 120 $ US.","Le 4 février, Manuel Antonio vers Uvita : horaire et prix à demander.","Le 6 février, Uvita vers l'aéroport : 15 h 45, 80 à 95 $ US.","Prix par personne relevés fin décembre. Demander si le ferry, le bateau et les taxes sont inclus, et si on vient vous chercher à l'hostel."] },
+  { t:"Sur place", l:["Ne rien laisser dans une voiture ou seul sur la plage.","En cas de courant, nager parallèlement à la plage.","Numéro d'urgence : 911."] },
+  { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Gourde","Carte de la zone téléchargée dans Google Maps"], check:true }
 ];
+
+// Premier jour du voyage (jour 1), sert à calculer toutes les dates
+window.START = "2027-01-24";
+
+// Marées à Bahía Uvita, prédictions NOAA (station TWC0341), heure du Costa Rica
+window.TIDES = [
+  { j:12, d:"Jeudi 4 février", low:["7 h 20","19 h 33"], high:"13 h 32", note:"Vous arrivez dans la journée : trop tard pour celle du matin, et il fait nuit pour celle du soir." },
+  { j:13, d:"Vendredi 5 février", low:["8 h 00","20 h 15"], high:"14 h 12", note:"Tombe en même temps que le départ des bateaux." },
+  { j:14, d:"Samedi 6 février", low:["8 h 37","20 h 53"], high:"14 h 49", best:true, note:"Le meilleur créneau : de l'ouverture du parc jusqu'à 10 h 30 environ." }
+];
+
+window.EAT = {
+  for:[{n:"Soda La Hormiga",d:"La soda la plus recommandée du village, casado autour de 6 $ US."},{n:"Soda Víquez",d:"Près du parc central, portions généreuses et petit budget."},{n:"La Fortuna Pub",d:"Pour boire un verre, souvent avec un concert."}],
+  san:[{n:"Soda Tiquicia",d:"Casado de poisson ou de poulet, 8 à 11 $ US, énormes portions."},{n:"Eat Street",d:"Plusieurs cuisines au même endroit, décontracté et pas cher."},{n:"La Lora Amarilla",d:"Le bar pour danser et écouter de la musique live."}],
+  man:[{n:"Soda Sánchez, Quepos",d:"Cuisine locale à petit prix, dès le petit-déjeuner."},{n:"Falafel Bar, Manuel Antonio",d:"Bon choix végétarien et bon marché."},{n:"Yolo Sports Bar, Manuel Antonio",d:"Pour sortir le soir, avec musique live."}],
+  uvi:[{n:"Soda Ranchito Doña María",d:"Casados maison dans la verdure. Plutôt le midi, ferme vers 16 h."},{n:"Los Laureles",d:"Soda et bar familial, connu pour son chifrijo."},{n:"Los Almendros, Uvita",d:"Grandes portions à l'entrée du parc Marino Ballena."}]
+};
+
+window.RAIN = {
+  warn:"S'il pleut fort, évite les baignades en rivière et les cascades : l'eau peut monter très vite, même si la pluie tombe plus haut.",
+  for:[{n:"Atelier chocolat",q:"Rainforest Chocolate Tour La Fortuna",d:"1 h 30, de la fève à la dégustation. 23 à 34 $ US."},{n:"Sources chaudes aménagées",q:"hot springs resort La Fortuna",d:"Les bassins d'un hôtel, encore plus agréables sous la pluie."}],
+  san:[{n:"Cours de yoga",q:"yoga Santa Teresa Costa Rica",d:"Beaucoup de studios couverts, à la séance."},{n:"Surf quand même",q:"Surf lessons Santa Teresa Costa Rica",d:"La pluie ne gêne pas, l'orage oui : demande à l'école."}],
+  man:[{n:"Plantation d'épices Villa Vanilla",q:"Villa Vanilla Rainforest Spices Quepos",d:"Vanille, cannelle et dégustation. Environ 65 $ US avec transport."},{n:"Marché de Quepos",q:"Mercado Municipal Quepos",d:"Pour manger local au sec, dans les petites sodas."}],
+  uvi:[{n:"Parque Reptilandia",q:"Parque Reptilandia Dominical",d:"Serpents, crocodiles et dragons de Komodo, de 9 h à 16 h 30. À 20 min d'Uvita, repas des animaux le vendredi."},{n:"Un café à Dominical",q:"café Dominical Costa Rica",d:"Pour regarder les vagues à l'abri."}]
+};
+
+// Budget par personne, en dollars américains. Les activités viennent du champ usd de chaque activité.
+window.BUDGET = {
+  rate:1.44, nights:13, night:21, days:13, food:25,
+  rides:[["r2","Aéroport vers La Fortuna",54],["r5","La Fortuna vers Santa Teresa",75],["r10","Santa Teresa vers Manuel Antonio, bateau",100],["r12","Manuel Antonio vers Uvita, à confirmer",40],["r14","Uvita vers l'aéroport",90]],
+  on:["r2","r5","r10","r12","r14","arenal","celeste","surf","montezuma","tortuga","parc","baleines","catuvita","queue"]
+};

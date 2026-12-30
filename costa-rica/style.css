@@ -1,3 +1,19 @@
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/hanken.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Shrikhand';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/shrikhand.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 :root{--orange:#C4380B;--yellow:#FFC629;--blue:#12479B;--ink:#17233F;--mute:#56617A;--line:#D9DFEA;--soft:#EEF2F9;--c:var(--blue)}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
@@ -10,7 +26,7 @@ h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.1;margin
 .top{grid-area:top;background:var(--orange);color:#fff;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.25rem .7rem;padding:calc(.6rem + env(safe-area-inset-top)) 1rem 0}
 #wheel svg{display:block;width:44px;height:44px}
 .top h1{font-size:1.75rem}
-.top nav{grid-column:1/-1;display:flex;gap:1.4rem}
+.top nav{grid-column:1/-1;display:flex;gap:clamp(.7rem,4vw,1.4rem)}
 .top nav button{background:none;border:0;border-bottom:4px solid transparent;color:#fff;font-weight:600;padding:.55rem 0;min-height:44px}
 .top nav button[aria-pressed=true]{border-color:var(--yellow)}
 
@@ -101,3 +117,44 @@ figcaption a{color:inherit}
 .hero{margin:0}
 .hero img{border-radius:0}
 .hero figcaption{padding:0 1rem}
+
+.extra{padding:1.2rem 1rem .5rem;border-top:1px solid var(--line)}
+.extra h3{margin:.6rem 0 .2rem;font-size:1.15rem;color:var(--c)}
+.places{list-style:none;margin:0 0 1rem;padding:0;max-width:60ch}
+.places li{padding:.5rem 0}
+.places a{display:inline-block;font-weight:800;color:var(--ink);text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:3px}
+.places span{display:block}
+.count{margin:0;padding:.8rem 1rem;background:var(--yellow);font-weight:800}
+.today{background:var(--c);color:#fff;padding:1.1rem 1rem 1.2rem}
+.today h2{font-size:1.7rem}
+.today .when{margin:0 0 .2rem}
+.today ul{margin:.6rem 0;padding-left:1.1rem;max-width:60ch}
+.today .places{padding:0}
+.today .places a{color:#fff;text-decoration-color:var(--yellow)}
+.today .chips button{background:#fff;color:var(--ink)}
+.today details{border-top:1px solid rgba(255,255,255,.35);margin-top:.8rem}
+.today details+details{margin-top:0}
+.today summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;font-weight:800;cursor:pointer;list-style:none}
+.today summary::-webkit-details-marker{display:none}
+.today summary::after{content:"+";font-size:1.4rem}
+.today details[open] summary::after{content:"\2212"}
+.today .next{margin:0;padding-top:.8rem;border-top:1px solid rgba(255,255,255,.35)}
+.days li.now .dnum{box-shadow:0 0 0 4px var(--yellow)}
+.tide{border-left:4px solid var(--line);padding:.1rem 0 .1rem .8rem;margin:.7rem 0;max-width:60ch}
+.tide.best{border-color:var(--yellow)}
+.tide p{margin:0}
+.today .tide{border-color:var(--yellow)}
+.off{border-radius:8px;background:var(--soft);padding:.7rem .9rem;margin:.8rem 0 0;max-width:60ch}
+.total{position:sticky;top:0;z-index:2;background:var(--ink);color:#fff;padding:.8rem 1rem}
+.total b{display:block;font:400 1.9rem/1.15 Shrikhand,serif}
+.info ul.parts{list-style:none;padding:0;margin:1rem 0}
+.parts li{display:grid;grid-template-columns:5rem 1fr 5.2rem;align-items:center;gap:.7rem}
+.parts i{height:12px;border-radius:3px;background:var(--orange);min-width:2px}
+.parts b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.bl label b{margin-left:auto;font-weight:600;white-space:nowrap}
+.ck.bl input:checked+span{text-decoration:none;color:inherit}
+.bl li{border-bottom:1px solid var(--line)}
+.ck input{flex:none}
+.num-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:52px;max-width:60ch}
+.num-in input{width:6rem;font:inherit;font-weight:600;text-align:right;padding:.5rem .6rem;border:2px solid var(--mute);border-radius:8px;color:inherit;background:#fff}
+.reset{background:none;border:2px solid var(--ink);border-radius:8px;font-weight:600;padding:.5rem 1rem;min-height:44px;margin:.6rem 0}
