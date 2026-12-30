@@ -140,28 +140,28 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Scarlet_Macaws_at_Uvita_Beach,_Costa_Rica_03.jpg",
   "cap": "Des aras à Uvita"
  },
- "_for": {
+ "etape-for": {
   "by": "Bernard Gagnon",
   "lic": "CC0",
   "licu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano_02.jpg",
   "cap": ""
  },
- "_san": {
+ "etape-san": {
   "by": "Vixitaly",
   "lic": "CC BY 3.0",
   "licu": "https://creativecommons.org/licenses/by/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Playa_Santa_Teresa_-_panoramio.jpg",
   "cap": ""
  },
- "_man": {
+ "etape-man": {
   "by": "Rauldmo",
   "lic": "domaine public",
   "licu": "",
   "page": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Manuel_Antonio_1.JPG",
   "cap": ""
  },
- "_uvi": {
+ "etape-uvi": {
   "by": "Giles Laurent",
   "lic": "CC BY-SA 4.0",
   "licu": "https://creativecommons.org/licenses/by-sa/4.0",
