@@ -1,13 +1,13 @@
 // Tout le contenu du site est ici : modifie ce fichier pour changer les étapes, activités ou jours.
 // type : "aventure" | "nature" | "detente"   free : true si gratuit   q : recherche Google Maps
 window.STOPS = [
-  { id:"for", name:"La Fortuna", color:"#0B7A4B", at:[10.4709,-84.6453], zoom:12, days:"Du 25 au 28 janvier",
+  { id:"for", name:"La Fortuna", color:"#0B7A4B", at:[10.4709,-84.6453], zoom:12, days:"Du 25 au 27 janvier",
     intro:"Un volcan, des rivières chaudes et la jungle. L'étape la plus active du voyage." },
-  { id:"san", name:"Santa Teresa", color:"#12479B", at:[9.6466,-85.1690], zoom:11, days:"Du 28 janvier au 2 février",
+  { id:"san", name:"Santa Teresa", color:"#12479B", at:[9.6466,-85.1690], zoom:11, days:"Du 27 au 30 janvier",
     intro:"Surf le matin, hamac l'après-midi, coucher de soleil sur la plage le soir." },
-  { id:"man", name:"Manuel Antonio", color:"#A3195B", at:[9.4020,-84.1560], zoom:12, days:"Du 2 au 4 février",
+  { id:"man", name:"Manuel Antonio", color:"#A3195B", at:[9.4020,-84.1560], zoom:12, days:"Du 30 janvier au 3 février, à confirmer",
     intro:"Des singes et des paresseux à deux pas de plages superbes." },
-  { id:"uvi", name:"Uvita", color:"#6A3FA0", at:[9.1650,-83.7400], zoom:11, days:"Du 4 au 6 février",
+  { id:"uvi", name:"Uvita", color:"#6A3FA0", at:[9.1650,-83.7400], zoom:11, days:"Du 3 au 6 février, à confirmer",
     intro:"La côte sauvage du sud : baleines, cascades et longues plages vides." }
 ];
 window.HUB = { name:"Alajuela, première nuit", at:[10.0163,-84.2116] };
@@ -48,7 +48,7 @@ window.ACTS = [
     d:"Singes, paresseux, toucans, puis baignade sur les plages du parc.", tip:"Fermé le mardi. Aucun billet sur place : réserve sur le site du SINAC. La nourriture y est interdite.",
     say:"Superbe à l'ouverture, bondé en fin de matinée. Marche au-delà de la première plage. Surveille tes affaires : les singes volent.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1yeu3fz/manuel_antonio_park_worth_it/" },
   { id:"espadilla", s:"man", n:"Playa Espadilla", type:"detente", free:true, price:"Gratuit", time:"À volonté", at:[9.3926,-84.1520], q:"Playa Espadilla Manuel Antonio",
-    d:"La grande plage publique, juste à côté du parc.", tip:"Idéale le jour de l'arrivée, quand le parc est fermé." },
+    d:"La grande plage publique, juste à côté du parc.", tip:"Idéale l'après-midi de l'arrivée." },
   { id:"biesanz", s:"man", n:"Playa Biesanz", type:"detente", free:true, price:"Gratuit", time:"2 à 3 h", at:[9.4009,-84.1684], q:"Playa Biesanz",
     d:"Une petite crique abritée, bonne pour le snorkeling.", tip:"Accès par un court sentier. Arrive tôt." },
   { id:"damas", s:"man", n:"Kayak à Isla Damas", type:"aventure", price:"Dès 50 $ US", usd:50, time:"3 h", at:[9.4508,-84.1937], q:"Isla Damas mangrove kayak Quepos",
@@ -56,7 +56,7 @@ window.ACTS = [
 
   { id:"queue", s:"uvi", n:"Queue de baleine", type:"nature", price:"6 à 8 $ US", usd:7, time:"2 à 3 h", at:[9.1490,-83.7620], q:"Whale Tail Marino Ballena National Park Uvita",
     d:"Un banc de sable en forme de queue de baleine, à 30 min de marche de l'entrée.", tip:"Visible seulement à marée basse. Le mieux est d'y aller environ 2 h avant et de revenir avant que la mer remonte. Vérifie l'heure d'ouverture : 7 h ou 8 h selon les sources.",
-    say:"Y aller 1 à 2 h avant la marée basse pour en profiter.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1q6x6ap/looking_for_things_to_do_in_ojochaluvita_area_in/" },
+    say:"Y aller 1 à 2 h avant la marée basse pour en profiter.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1q6x6ap/looking_for_things_to_do_in_ojochaluvita_area_in/" },
   { id:"baleines", s:"uvi", n:"Baleines à bosse en bateau", type:"aventure", price:"75 à 140 $ US", usd:90, time:"Demi-journée", at:[9.1560,-83.7520], q:"Whale watching Uvita Costa Rica",
     d:"Janvier et février sont le pic de cette saison.", tip:"Les bateaux partent souvent vers 8 h 30. L'entrée du parc est souvent comprise dans l'excursion.",
     say:"Plusieurs en ont vu en janvier et février, parfois après une longue attente, mais ce n'est pas garanti. Les compagnies se valent.", src:"https://www.reddit.com/r/CostaRicaTravel/comments/1aiffqk/whales_in_uvita/" },
@@ -72,25 +72,25 @@ window.ACTS = [
 window.DAYS = [
   { j:1, w:"dimanche", s:null, t:"Arrivée à Alajuela", p:["Atterrissage un peu avant minuit : la navette de nuit ne roule plus, prévoir un taxi ou un Uber.","Prévenir l'hostel de l'arrivée tardive."] },
   { j:2, w:"lundi", s:"for", t:"Navette vers La Fortuna", go:"Environ 3 h", p:["Navette partagée à 9 h ou 14 h 30 depuis l'aéroport.","Avec celle du matin, El Salto est possible en fin d'après-midi."], a:["salto"] },
-  { j:3, w:"mardi", s:"for", t:"Volcan et eaux chaudes", p:["Rando à l'Arenal le matin.","El Choyin en fin de journée."], a:["arenal","choyin"] },
-  { j:4, w:"mercredi", s:"for", t:"Grosse sortie", p:["Río Celeste à la journée,","ou la cascade et les ponts suspendus."], a:["celeste","cascade","mistico"] },
-  { j:5, w:"jeudi", s:"san", t:"Navette et ferry vers Santa Teresa", go:"Environ 8 h", p:["Départ à 5 h 30 pour arriver vers 13 h 30, ou à 9 h pour arriver vers 17 h.","Le ferry va de Puntarenas à Paquera."] },
-  { j:6, w:"vendredi", s:"san", t:"Premier surf", p:["Matinée tranquille, surtout si vous êtes sortis la veille.","Cours de surf l'après-midi, puis soirée latino à Tikiliano."], a:["surf"] },
-  { j:7, w:"samedi", s:"san", t:"Montezuma", p:["Cascades, puis le village.","Le soir, grosse soirée à Tikiliano pour ceux qui veulent sortir."], a:["montezuma"] },
-  { j:8, w:"dimanche", s:"san", t:"Journée libre", p:["Récupération après le samedi soir : plage, surf ou yoga.","Coucher de soleil à Playa Hermosa."], a:["hermosa"] },
-  { j:9, w:"lundi", s:"san", t:"Isla Tortuga", p:["Snorkeling et plage en bateau, départ tôt le matin.","Soirée calme : la navette part à 7 h demain."], a:["tortuga"] },
-  { j:10, w:"mardi", s:"man", t:"Bateau vers Manuel Antonio", go:"Environ 6 h", p:["Navette à 7 h jusqu'à Montezuma, bateau-taxi, puis route : arrivée vers 13 h.","Le parc est fermé aujourd'hui : après-midi à la plage."], a:["espadilla"] },
-  { j:11, w:"mercredi", s:"man", t:"Parc national", p:["Entrée dès l'ouverture.","Playa Biesanz l'après-midi."], a:["parc","biesanz"] },
-  { j:12, w:"jeudi", s:"uvi", t:"Navette vers Uvita", go:"Environ 1 h 30", p:["Horaire à demander.","Une fois installés, Dominical ou Nauyaca si le temps le permet."], a:["dominical","nauyaca"] },
-  { j:13, w:"vendredi", s:"uvi", t:"Baleines", p:["Sortie en bateau le matin, souvent vers 8 h 30.","Cascade d'Uvita l'après-midi."], a:["baleines","catuvita"] },
-  { j:14, w:"samedi", s:"uvi", t:"Queue de baleine, puis aéroport", go:"4 à 5 h", p:["Marée basse à 8 h 37 : partir à la Queue de baleine dès l'ouverture du parc.","Douche et sacs, puis navette à 15 h 45. Arrivée à l'aéroport vers 20 h ou 21 h.","Dîner sur place : le vol part dans la nuit."], a:["queue"] },
+  { j:3, w:"mardi", s:"for", t:"Volcan et eaux chaudes", p:["Votre seule journée complète ici : Arenal le matin, El Choyin en fin de journée.","Autre choix : Río Celeste à la journée."], a:["arenal","choyin","celeste"] },
+  { j:4, w:"mercredi", s:"san", t:"Navette et ferry vers Santa Teresa", go:"Environ 8 h", p:["Départ à 5 h 30 pour arriver vers 13 h 30, ou à 9 h pour arriver vers 17 h.","Le soir, la grosse soirée de Banana Beach."] },
+  { j:5, w:"jeudi", s:"san", t:"Surf et Somos", p:["Cours de surf en fin de matinée ou l'après-midi, coucher de soleil à Playa Hermosa.","Le soir, Somos puis Tikiliano."], a:["surf","hermosa"] },
+  { j:6, w:"vendredi", s:"san", t:"Montezuma", p:["Cascades, puis le village.","Autre choix : Isla Tortuga, mais départ tôt après la soirée.","Soirée calme : la navette part à 7 h demain."], a:["montezuma","tortuga"] },
+  { j:7, w:"samedi", s:"man", t:"Bateau vers Manuel Antonio", go:"Environ 6 h", p:["Navette à 7 h jusqu'à Montezuma, bateau-taxi, puis route : arrivée vers 13 h.","Plage l'après-midi, et Cuban Republik à Quepos le soir."], a:["espadilla"] },
+  { j:8, w:"dimanche", s:"man", t:"Plage et repos", p:["Playa Biesanz le matin, avant le monde.","Reste de la journée libre."], a:["biesanz"] },
+  { j:9, w:"lundi", s:"man", t:"Parc national", p:["Entrée dès l'ouverture, avec un guide si possible.","C'est le bon jour : le parc est fermé demain."], a:["parc"] },
+  { j:10, w:"mardi", s:"man", t:"Kayak dans la mangrove", p:["Isla Damas, à l'heure de la marée haute.","Le parc est fermé aujourd'hui."], a:["damas"] },
+  { j:11, w:"mercredi", s:"uvi", t:"Navette vers Uvita", go:"Environ 1 h 30", p:["Horaire à demander.","Une fois installés, Dominical ou Nauyaca si le temps le permet."], a:["dominical","nauyaca"] },
+  { j:12, w:"jeudi", s:"uvi", t:"Baleines", p:["Sortie en bateau le matin, souvent vers 8 h 30.","Cascade d'Uvita l'après-midi."], a:["baleines","catuvita"] },
+  { j:13, w:"vendredi", s:"uvi", t:"Queue de baleine", p:["Marée basse à 8 h 00 : y aller dès l'ouverture du parc.","Après-midi libre, puis Fuego Brew à Dominical le soir."], a:["queue","dominical"] },
+  { j:14, w:"samedi", s:"uvi", t:"Dernier jour, puis aéroport", go:"4 à 5 h", p:["Matinée libre, ou deuxième chance pour la Queue de baleine (marée basse à 8 h 37).","Douche et sacs, puis navette à 15 h 45. Arrivée à l'aéroport vers 20 h ou 21 h.","Dîner sur place : le vol part dans la nuit."], a:["queue"] },
   { j:15, w:"dimanche", s:null, t:"Retour à Montréal", p:["Décollage vers 2 h du matin, escale de presque 4 h à Bogota.","Arrivée à Montréal en milieu d'après-midi."] }
 ];
 
 window.INFO = [
   { t:"À réserver avant de partir", l:["Billets du parc Manuel Antonio, aucun n'est vendu à l'entrée.","En haute saison, ces billets peuvent partir 1 à 2 semaines avant : à prendre dès que les dates sont confirmées.","Río Celeste (parc Tenorio), si vous choisissez cette sortie.","Les navettes, dès que les nuits sont confirmées : fin janvier est en haute saison."],
     a:["Ouvrir le site du SINAC","https://serviciosenlinea.sinac.go.cr"] },
-  { t:"Navettes partagées", l:["Le 25 janvier, aéroport vers La Fortuna : 9 h ou 14 h 30, 44 à 64 $ US.","Le 28 janvier, La Fortuna vers Santa Teresa : 5 h 30 ou 9 h, 55 à 95 $ US.","Le 2 février, Santa Teresa vers Manuel Antonio en bateau : 7 h, 90 à 120 $ US.","Le 4 février, Manuel Antonio vers Uvita : horaire et prix à demander.","Le 6 février, Uvita vers l'aéroport : 15 h 45, 80 à 95 $ US.","Prix par personne relevés fin décembre. Demander si le ferry, le bateau et les taxes sont inclus, et si on vient vous chercher à l'hostel."] },
+  { t:"Navettes partagées", l:["Le 25 janvier, aéroport vers La Fortuna : 9 h ou 14 h 30, 44 à 64 $ US.","Le 27 janvier, La Fortuna vers Santa Teresa : 5 h 30 ou 9 h, 55 à 95 $ US.","Le 30 janvier, Santa Teresa vers Manuel Antonio en bateau : 7 h, 90 à 120 $ US.","Le 3 février (à confirmer), Manuel Antonio vers Uvita : horaire et prix à demander.","Le 6 février, Uvita vers l'aéroport : 15 h 45, 80 à 95 $ US.","Prix par personne relevés fin décembre. Demander si le ferry, le bateau et les taxes sont inclus, et si on vient vous chercher à l'hostel."] },
   { t:"Pièges à éviter", l:["Santa Teresa : chère, avec des frais parfois ajoutés à la fin. Demander le prix total avant de dire oui.","Manuel Antonio : de faux guides et de faux gardiens abordent les touristes avant l'entrée. N'acheter qu'en ligne.","Manuel Antonio : gourde réutilisable obligatoire, les bouteilles jetables sont refusées.","La Fortuna : éviter les visites en gros groupe."] },
   { t:"Sur place", l:["Ne rien laisser dans une voiture ou seul sur la plage.","En cas de courant, nager parallèlement à la plage.","Numéro d'urgence : 911."] },
   { t:"Dans le sac", l:["Crème solaire et anti-moustique","Chaussures qui accrochent dans l'eau","Veste de pluie légère","Sac étanche pour le bateau","Lampe frontale","Capotes 😏🍆","Gourde réutilisable","Carte de la zone téléchargée dans Google Maps"], check:true }
@@ -101,9 +101,9 @@ window.START = "2027-01-24";
 
 // Marées à Bahía Uvita, prédictions NOAA (station TWC0341), heure du Costa Rica
 window.TIDES = [
-  { j:12, d:"Jeudi 4 février", low:["7 h 20","19 h 33"], high:"13 h 32", note:"Vous arrivez dans la journée : trop tard pour celle du matin, et il fait nuit pour celle du soir." },
-  { j:13, d:"Vendredi 5 février", low:["8 h 00","20 h 15"], high:"14 h 12", note:"Tombe en même temps que le départ des bateaux." },
-  { j:14, d:"Samedi 6 février", low:["8 h 37","20 h 53"], high:"14 h 49", best:true, note:"Le meilleur créneau : de l'ouverture du parc jusqu'à 10 h 30 environ." }
+  { j:12, d:"Jeudi 4 février", low:["7 h 20","19 h 33"], high:"13 h 32", note:"Trop proche du départ des bateaux." },
+  { j:13, d:"Vendredi 5 février", low:["8 h 00","20 h 15"], high:"14 h 12", best:true, note:"Le créneau prévu : de l'ouverture du parc jusqu'à 10 h environ." },
+  { j:14, d:"Samedi 6 février", low:["8 h 37","20 h 53"], high:"14 h 49", note:"Deuxième chance, jusqu'à 10 h 30 environ." }
 ];
 
 window.EAT = {
@@ -125,13 +125,13 @@ window.RAIN = {
 window.BUDGET = {
   rate:1.44, nights:13, night:21, days:13, food:25,
   rides:[["r2","Aéroport vers La Fortuna",54],["r5","La Fortuna vers Santa Teresa",75],["r10","Santa Teresa vers Manuel Antonio, bateau",100],["r12","Manuel Antonio vers Uvita, à confirmer",40],["r14","Uvita vers l'aéroport",90]],
-  on:["r2","r5","r10","r12","r14","arenal","celeste","surf","montezuma","tortuga","parc","baleines","catuvita","queue"]
+  on:["r2","r5","r10","r12","r14","arenal","surf","montezuma","parc","damas","baleines","catuvita","queue"]
 };
 
 window.PARTY = {
   warn:"Les soirées changent souvent : vérifie l'Instagram du lieu le jour même. Prévois le retour en taxi, garde ton verre à l'œil et ne te baigne pas la nuit.",
   for:[{n:"La Fortuna Pub",d:"Bières et concerts, ambiance détendue."},{n:"Lava Lounge",q:"Lava Lounge La Fortuna Costa Rica",d:"Bar-restaurant au centre du village, recommandé par un youtubeur."}],
-  san:[{n:"Somos, jeudi 28 janvier",q:"Somos Santa Teresa Costa Rica",d:"Annoncée comme la plus grosse soirée de la semaine. Fermerait vers 23 h : commencez ici, puis Tikiliano."},{n:"Tikiliano, vendredi 29 et samedi 30 janvier",q:"Tikiliano Santa Teresa Costa Rica",d:"Latino et reggaeton le vendredi, grosse soirée le samedi."},{n:"Banana Beach",q:"Banana Beach Santa Teresa Costa Rica",d:"Musique live et feu de camp sur la plage. Ferme tôt, et sa grosse soirée est le mercredi."}],
-  man:[{n:"Cuban Republik, Quepos",q:"Cuban Republik Disco Lounge Quepos",d:"La boîte du coin : salsa, reggaeton et bachata. Plus calme en semaine."},{n:"El Patio de Café Milagro",q:"Cafe Milagro Manuel Antonio",d:"Cocktails et musique live, plus tranquille."}],
+  san:[{n:"Somos, jeudi 28 janvier",q:"Somos Santa Teresa Costa Rica",d:"Annoncée comme la plus grosse soirée de la semaine à Santa Teresa. Fermerait vers 23 h : commencez ici, puis Tikiliano."},{n:"Tikiliano, jeudi 28 ou vendredi 29 janvier",q:"Tikiliano Santa Teresa Costa Rica",d:"Après Somos le jeudi, ou latino et reggaeton le vendredi. Attention, bateau tôt le samedi."},{n:"Banana Beach, mercredi 27 janvier",q:"Banana Beach Santa Teresa Costa Rica",d:"Sa grosse soirée house, le soir de votre arrivée. Ferme assez tôt."}],
+  man:[{n:"Cuban Republik, Quepos, samedi 30 janvier",q:"Cuban Republik Disco Lounge Quepos",d:"La boîte du coin : salsa, reggaeton et bachata."},{n:"El Patio de Café Milagro",q:"Cafe Milagro Manuel Antonio",d:"Cocktails et musique live, plus tranquille."}],
   uvi:[{n:"Fuego Brew Co., vendredi 5 février",q:"Fuego Brew Co Dominical",d:"Bières artisanales à Dominical, concert la plupart des vendredis, jusqu'à minuit."}]
 };
